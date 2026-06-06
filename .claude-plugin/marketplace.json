@@ -1,0 +1,16 @@
+{
+  "name": "datatug",
+  "owner": {
+    "name": "DataTug"
+  },
+  "plugins": [
+    {
+      "name": "datatug",
+      "source": {
+        "source": "github",
+        "repo": "datatug/ai-plugin"
+      },
+      "description": "DataTug CLI plugin: skills that teach AI agents how to use the datatug CLI for data exploration, dataset management, schema scanning, and query execution."
+    }
+  ]
+}
