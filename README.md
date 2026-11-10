@@ -29,7 +29,7 @@ codex plugin marketplace add datatug/ai-marketplace
 
 Codex reads [`.agents/plugins/marketplace.json`](./.agents/plugins/marketplace.json), which references each plugin repo directly (no vendored copies).
 
-> **Note — `ref: "main"` is intentional.** The `git-subdir` sources pin Codex to each plugin's `main` branch rather than to a release tag. Only releasable changes land on `main`, so Codex always tracks a shippable tip and picks up updates automatically without a per-release `ref` bump here. The `<name>--v<version>` tags remain as release markers (and for Claude Code's resolver); switch a `ref` to a tag only if you need Codex pinned to a specific release.
+> Each Codex `url` source points to a plugin repository and uses `ref: "main"` to track its default release branch. Set `ref` to a release tag to pin a specific version.
 
 ## Plugins
 

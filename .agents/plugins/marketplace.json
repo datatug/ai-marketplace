@@ -7,9 +7,8 @@
     {
       "name": "datatug",
       "source": {
-        "source": "git-subdir",
+        "source": "url",
         "url": "https://github.com/datatug/ai-plugin.git",
-        "path": ".",
         "ref": "main"
       },
       "policy": {
@@ -21,9 +20,8 @@
     {
       "name": "specscore",
       "source": {
-        "source": "git-subdir",
+        "source": "url",
         "url": "https://github.com/specscore/ai-plugin-specscore.git",
-        "path": ".",
         "ref": "main"
       },
       "policy": {
@@ -35,9 +33,8 @@
     {
       "name": "specstudio",
       "source": {
-        "source": "git-subdir",
+        "source": "url",
         "url": "https://github.com/specscore/specstudio-skills.git",
-        "path": ".",
         "ref": "main"
       },
       "policy": {
