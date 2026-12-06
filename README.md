@@ -2,7 +2,7 @@
 
 Multi-agent marketplace for AI plugins aligned with the [DataTug](https://datatug.io) data tooling ecosystem. Claude Code and Codex consume this marketplace directly; the individual plugins also install into Gemini CLI, GitHub Copilot CLI, and Cursor (see [Other agents](#other-agents)).
 
-> **Plugins vs CLIs.** This marketplace indexes AI-agent **plugins** - skill bundles that teach AI agents how to use DataTug and related tooling. The CLI binaries themselves are separate; see the [DataTug CLI](https://github.com/datatug/datatug-cli) and [SpecScore install](https://specscore.md/install) docs for CLI installation.
+> **Plugins vs CLIs.** This marketplace indexes AI-agent **plugins** - skill bundles that teach AI agents how to use DataTug and related tooling. The CLI binaries themselves are separate; see the [DataTug CLI](https://github.com/datatug/datatug-cli) and [SpecsCore install](https://specscore.md/install) docs for CLI installation.
 
 ## Install
 
@@ -63,7 +63,7 @@ Wraps the [`specscore` CLI](https://github.com/specscore/specscore-cli) as agent
 
 ### `specstudio`
 
-**SpecScore Studio** is the first-party authoring surface for SpecScore. The `specstudio` plugin delivers the spec-driven development workflow - ideate, design, plan, build, verify, recap, review, ship - as an AI-agent skills bundle. Distributed from [`specscore/specstudio-skills`](https://github.com/specscore/specstudio-skills).
+**SpecsCore Studio** is the first-party authoring surface for SpecsCore. The `specstudio` plugin delivers the spec-driven development workflow - ideate, design, plan, build, verify, recap, review, ship - as an AI-agent skills bundle. Distributed from [`specscore/specstudio-skills`](https://github.com/specscore/specstudio-skills).
 
 ## Why A Separate Marketplace
 
